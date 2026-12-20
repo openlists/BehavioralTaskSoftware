@@ -95,6 +95,16 @@ StimuliApp is an app / platform for creating psychophysics tasks for iOS and iPa
 [HomePage](https://www.stimuliapp.com/) -
 [Github](https://github.com/marinraf/StimuliApp)
 
+### DOPSYCHO
+
+![Language](https://img.shields.io/badge/Language-javascript-yellow.svg)
+![Language](https://img.shields.io/badge/GUI-yes-lightgrey.svg)
+
+DOPSYCHO is a browser-based workbench for creating and running psychology experiments and surveys on jsPsych, SurveyJS, and PsychoJS, with pre-launch pilot QA checks and offline ZIP / PsychoPy Builder export.
+
+[HomePage](https://www.dopsycho.com/) -
+[Github](https://github.com/max7107118046-web/open-psychology-paradigms)
+
 ## Task Implementations
 
 The following are collection of or individual tasks implementations.
@@ -111,3 +121,4 @@ Pavlovia is a forum for researchers to share and run experiments.
 - A [memory span task](https://github.com/tmalsburg/py-span-task), implemented in Python
 - A [stop-signal task](https://github.com/bramzandbelt/StPy), implemented in Python
 - Some [experiments](https://bartlettje.github.io/BartlettJE.github.io/experiments/), in OpenSesame and Psychopy, by James E Bartlett
+- [Open Psychology Paradigms](https://github.com/max7107118046-web/open-psychology-paradigms): standalone offline HTML/JS implementations of Stroop, Eriksen Flanker, Go/No-Go, and 2-Back tasks with trial-level reaction-time CSV export (MIT license)
